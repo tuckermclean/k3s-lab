@@ -20,7 +20,7 @@ spec:
       # Restart the pod to refresh content: kubectl -n hero rollout restart deploy/hero
       initContainers:
         - name: clone
-          image: alpine/git:v2.54.0@sha256:77418e6e7c7f434c4a98eaff04ef16840cf03649c881c03948e3e213923e3136
+          image: alpine/git:v2.54.1@sha256:27279f417b0d0f6267fe22468fb12ecc2dd84783e6b44a6642d1c31f61e174b7
           command:
             - sh
             - -c
@@ -33,7 +33,7 @@ spec:
               mountPath: /web
       containers:
         - name: nginx
-          image: nginx:1.31-alpine@sha256:4a73073bd557c65b759505da037898b61f1be6cbcc3c2c3aeac22d2a470c1752
+          image: nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
           ports:
             - name: http
               containerPort: 80
