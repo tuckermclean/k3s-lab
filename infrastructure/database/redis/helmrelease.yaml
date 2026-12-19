@@ -15,7 +15,7 @@ spec:
   chart:
     spec:
       chart: redis-ha
-      version: "4.39.0"
+      version: "4.51.0"
       sourceRef:
         kind: HelmRepository
         name: dandydeveloper
@@ -27,7 +27,7 @@ spec:
     # Verified: docker buildx imagetools inspect docker.io/library/redis:8.4.4-alpine
     image:
       repository: docker.io/library/redis
-      tag: "8.8.0-alpine"
+      tag: "8.12.2-alpine"
 
     replicas: 3
 
@@ -93,7 +93,7 @@ spec:
           maxUnavailable: 1
       image:
         repository: docker.io/library/haproxy
-        tag: "3.4.2-alpine"
+        tag: "3.5.1-alpine"
       resources:
         requests:
           cpu: 25m

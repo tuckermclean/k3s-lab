@@ -86,7 +86,7 @@ spec:
                 path: /spec/template/spec/initContainers/0
                 value:
                   name: check-redis-clear-s3
-                  image: amazon/aws-cli:2.36.4@sha256:7cbd2e4d2c469c5c448dc249c7c8109ada7fa6ae57a1dc3f348fa39d19b6c689
+                  image: amazon/aws-cli:2.44.5@sha256:ac9e777bb646806860458cb4f10d89301e3208f3c0e8d44dc20fc47af12d0835
                   command:
                   - sh
                   - -c
